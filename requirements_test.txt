@@ -2,4 +2,4 @@ pytest-homeassistant-custom-component==0.13.375
 ha-browser-companion>=0.1.1
 # pytest-homeassistant-custom-component 0.13.375 still patches
 # habluetooth.util.recover_adapter, which habluetooth 10 removed.
-habluetooth<10
+habluetooth<11
